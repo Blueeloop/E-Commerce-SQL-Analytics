@@ -1,0 +1,4 @@
+delivery_bucket,delivered_orders,average_order_value,average_review_score,order_share_pct
+early,88644,136.06,4.29,91.89
+on time,1292,133.9,4.04,1.34
+late,6534,150.89,2.27,6.77

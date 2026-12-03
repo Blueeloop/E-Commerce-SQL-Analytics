@@ -1,0 +1,5 @@
+value_rank,payment_type,delivered_orders,payment_value,average_payment_value,value_share_pct
+1,credit_card,74304,12101094.88,162.86,78.46
+2,boleto,19191,2769932.58,144.33,17.96
+3,voucher,3679,343013.19,93.24,2.22
+4,debit_card,1485,208421.12,140.35,1.35
